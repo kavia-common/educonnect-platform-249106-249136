@@ -24,9 +24,13 @@ app = FastAPI(
     description=(
         "Backend API for the EduConnect dashboard.\n\n"
         "Auth (DEV scaffolding): send `Authorization: Bearer dev:<email>`.\n"
-        "Seed emails include: `student1@educonnect.test`, `teacher1@educonnect.test`."
+        "Seed emails include: `student1@educonnect.test`, `teacher1@educonnect.test`.\n\n"
+        "Teacher/Admin management:\n"
+        "- Courses: POST/PATCH/DELETE /api/courses\n"
+        "- Assignments: POST/PATCH/DELETE /api/assignments\n"
+        "- Announcements: POST/PATCH/DELETE /api/announcements\n"
     ),
-    version="0.2.0",
+    version="0.3.0",
     openapi_tags=openapi_tags,
 )
 
